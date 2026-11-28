@@ -1,0 +1,55 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@import "nativewind/theme";
+
+/* NativeWind v5 Theme */
+@theme {
+  /* Primary colors */
+  --color-primary: #030014;
+  --color-secondary: #151313;
+
+  /* Light palette */
+  --color-light-100: #d6c6ff;
+  --color-light-200: #a8b8ff;
+  --color-light-300: #9ca4ab;
+  --color-light-400: #e5e7eb;
+  --color-light-500: #f3f4f6;
+
+  /* Dark palette */
+  --color-dark-100: #221f3d;
+  --color-dark-200: #151326;
+  --color-dark-300: #0d0b1a;
+  --color-dark-400: #080714;
+  --color-dark-500: #030014;
+
+  /* Accent colors */
+  --color-accent: #8b5cf6;
+  --color-accent-light: #a78bfa;
+  --color-accent-dark: #6d28d9;
+
+  /* Backgrounds */
+  --color-background-light: #f8f7ff;
+  --color-background-dark: #030014;
+
+  /* Surfaces and cards */
+  --color-surface-light: #ffffff;
+  --color-surface-dark: #151313;
+
+  /* Text colors */
+  --color-text-primary: #17142b;
+  --color-text-secondary: #6b7280;
+  --color-text-light: #f9fafb;
+  --color-text-muted: #9ca3af;
+
+  /* Borders */
+  --color-border-light: #e5e7eb;
+  --color-border-dark: #2b2742;
+
+  /* Status colors */
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #38bdf8;
+}
